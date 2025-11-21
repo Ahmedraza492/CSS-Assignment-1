@@ -1,0 +1,14 @@
+.square{
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    border: 1px solid #333;
+    
+}
+.button{
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    height: 15%;
+    width: 70%;
+}
